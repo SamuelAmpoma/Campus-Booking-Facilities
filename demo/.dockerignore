@@ -1,0 +1,8 @@
+target/
+.mvn/
+.vscode/
+.git/
+.gitignore
+*.md
+mvnw
+mvnw.cmd
